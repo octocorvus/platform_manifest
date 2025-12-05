@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/heads/16-qpr1"/>
-  <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/heads/16-qpr1"/>
+  <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/heads/16-qpr2"/>
+  <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/heads/16-qpr2"/>
   <remote name="aosp" fetch="https://android.googlesource.com" review="https://android-review.googlesource.com/"/>
-  <default revision="refs/tags/android-16.0.0_r3" remote="aosp" sync-j="4"/>
-  <superproject name="platform/superproject" remote="aosp" revision="android-16.0.0_r3"/>
+  <default revision="refs/tags/android-16.0.0_r4" remote="aosp" sync-j="4"/>
+  <superproject name="platform/superproject" remote="aosp" revision="android-16.0.0_r4"/>
   <contactinfo bugurl="go/repo-bug"/>
   <project path="art" name="platform_art" groups="pdk" remote="grapheneos" aosp-name="platform/art"/>
   <project path="bionic" name="platform_bionic" groups="pdk" remote="grapheneos" aosp-name="platform/bionic"/>
@@ -95,7 +95,6 @@
   <project path="external/Auditor" name="platform_external_Auditor" remote="grapheneos" clone-depth="1"/>
   <project path="external/auto" name="platform/external/auto" groups="pdk"/>
   <project path="external/automotive-design-compose-protos" name="platform/external/automotive-design-compose-protos" groups="pdk"/>
-  <project path="external/autotest" name="platform/external/autotest" groups="pdk-fs"/>
   <project path="external/avb" name="platform/external/avb" groups="pdk"/>
   <project path="external/aws-crt-java" name="platform/external/aws-crt-java" groups="pdk,tradefed"/>
   <project path="external/aws-eventstream-java" name="platform/external/aws-eventstream-java" groups="pdk,tradefed"/>
@@ -155,7 +154,6 @@
   <project path="external/dynamic_depth" name="platform/external/dynamic_depth" groups="pdk"/>
   <project path="external/e2fsprogs" name="platform/external/e2fsprogs" groups="pdk"/>
   <project path="external/easymock" name="platform/external/easymock" groups="pdk"/>
-  <project path="external/edid-decode" name="platform/external/edid-decode" groups="pdk"/>
   <project path="external/eigen" name="platform/external/eigen" groups="pdk"/>
   <project path="external/elfutils" name="platform/external/elfutils" groups="pdk"/>
   <project path="external/emboss" name="platform/external/emboss" groups="pdk"/>
@@ -177,6 +175,7 @@
   <project path="external/federated-compute" name="platform/external/federated-compute" groups="pdk"/>
   <project path="external/fft2d" name="platform/external/fft2d" groups="pdk"/>
   <project path="external/fhir/spec/r4" name="platform/external/fhir/spec/r4" groups="pdk"/>
+  <project path="external/fio" name="platform/external/fio" groups="pdk"/>
   <project path="external/firebase-messaging" name="platform/external/firebase-messaging" groups="pdk"/>
   <project path="external/flac" name="platform/external/flac" groups="pdk"/>
   <project path="external/flashrom" name="platform/external/flashrom" groups="pdk"/>
@@ -218,6 +217,7 @@
   <project path="external/google-fonts/source-sans-pro" name="platform/external/google-fonts/source-sans-pro" groups="pdk"/>
   <project path="external/google-fonts/zilla-slab" name="platform/external/google-fonts/zilla-slab" groups="pdk"/>
   <project path="external/google-fruit" name="platform/external/google-fruit" groups="pdk"/>
+  <project path="external/google-highway" name="platform/external/google-highway" groups="pdk"/>
   <project path="external/google-java-format" name="platform/external/google-java-format" groups="pdk"/>
   <project path="external/google-smali" name="platform/external/google-smali" groups="pdk"/>
   <project path="external/googleapis" name="platform/external/googleapis" groups="pdk,tradefed"/>
@@ -232,6 +232,7 @@
   <project path="external/guava" name="platform/external/guava" groups="pdk"/>
   <project path="external/guice" name="platform/external/guice" groups="pdk"/>
   <project path="external/gwp_asan" name="platform/external/gwp_asan" groups="pdk"/>
+  <project path="external/hafnium" name="platform/external/hafnium" groups="pdk"/>
   <project path="external/hamcrest" name="platform/external/hamcrest" groups="pdk"/>
   <project path="external/hardened_malloc" name="hardened_malloc" remote="grapheneos"/>
   <project path="external/harfbuzz_ng" name="platform/external/harfbuzz_ng" groups="pdk,qcom_msm8x26"/>
@@ -244,7 +245,6 @@
   <project path="external/image_io" name="platform/external/image_io" groups="pdk"/>
   <project path="external/ims" name="platform/external/ims" groups="pdk"/>
   <project path="external/Info" name="platform_external_Info" groups="pdk-fs" remote="grapheneos" clone-depth="1"/>
-  <project path="external/intel-media-driver" name="platform/external/intel-media-driver" groups="pdk"/>
   <project path="external/intel-pmt-metadata" name="platform/external/intel-pmt-metadata" groups="pdk"/>
   <project path="external/iperf3" name="platform/external/iperf3" groups="pdk"/>
   <project path="external/iproute2" name="platform/external/iproute2" groups="pdk"/>
@@ -322,6 +322,7 @@
   <project path="external/libgsm" name="platform/external/libgsm" groups="pdk"/>
   <project path="external/libhevc" name="platform/external/libhevc" groups="pdk"/>
   <project path="external/libjpeg-turbo" name="platform/external/libjpeg-turbo" groups="pdk"/>
+  <project path="external/libjxl" name="platform/external/libjxl" groups="pdk"/>
   <project path="external/libkmsxx" name="platform/external/libkmsxx" groups="pdk"/>
   <project path="external/liblc3" name="platform/external/liblc3" groups="pdk"/>
   <project path="external/libldac" name="platform/external/libldac" groups="pdk"/>
@@ -431,8 +432,6 @@
   <project path="external/ow2-asm" name="platform/external/ow2-asm" groups="pdk"/>
   <project path="external/owasp/java-encoder" name="platform/external/owasp/java-encoder" groups="pdk"/>
   <project path="external/owasp/sanitizer" name="platform/external/owasp/sanitizer" groups="pdk"/>
-  <project path="external/pandora/avatar" name="platform/external/pandora/avatar" groups="pdk"/>
-  <project path="external/pandora/bt-test-interfaces" name="platform/external/pandora/bt-test-interfaces" groups="pdk"/>
   <project path="external/pandora/mmi2grpc" name="platform/external/pandora/mmi2grpc" groups="pdk"/>
   <project path="external/parameter-framework" name="platform/external/parameter-framework" groups="pdk"/>
   <project path="external/pciutils" name="platform/external/pciutils" groups="pdk"/>
@@ -446,6 +445,7 @@
   <project path="external/pigweed" name="platform/external/pigweed" groups="pdk"/>
   <project path="external/pixman" name="platform/external/pixman" groups="pdk"/>
   <project path="external/ply" name="platform/external/ply" groups="pdk"/>
+  <project path="external/pogreb" name="platform/external/pogreb" groups="pdk"/>
   <project path="external/private-join-and-compute" name="platform/external/private-join-and-compute" groups="pdk"/>
   <project path="external/protobuf" name="platform/external/protobuf" groups="pdk,sysui-studio"/>
   <project path="external/pthreadpool" name="platform/external/pthreadpool" groups="pdk"/>
@@ -469,6 +469,7 @@
   <project path="external/python/mobly" name="platform/external/python/mobly" groups="pdk"/>
   <project path="external/python/oauth2client" name="platform/external/python/oauth2client" groups="vts,pdk"/>
   <project path="external/python/parse_type" name="platform/external/python/parse_type" groups="vts,pdk"/>
+  <project path="external/python/pexpect" name="platform/external/python/pexpect" groups="pdk"/>
   <project path="external/python/portpicker" name="platform/external/python/portpicker" groups="pdk"/>
   <project path="external/python/ptyprocess" name="platform/external/python/ptyprocess" groups="pdk"/>
   <project path="external/python/pyasn1" name="platform/external/python/pyasn1" groups="vts,pdk"/>
@@ -499,6 +500,7 @@
   <project path="external/robolectric" name="platform/external/robolectric" groups="pdk-cw-fs,pdk-fs,sysui-studio"/>
   <project path="external/roboto-flex-fonts" name="platform/external/roboto-flex-fonts" groups="pdk"/>
   <project path="external/roboto-fonts" name="platform/external/roboto-fonts" groups="pdk"/>
+  <project path="external/roboto-mono" name="platform/external/roboto-mono" groups="pdk"/>
   <project path="external/rootdev" name="platform/external/rootdev" groups="pdk"/>
   <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io" groups="pdk"/>
   <project path="external/rust/autocxx" name="platform/external/rust/autocxx" groups="pdk"/>
@@ -509,7 +511,9 @@
   <project path="external/rust/crates/vhost-device-vsock" name="platform/external/rust/crates/vhost-device-vsock" groups="pdk"/>
   <project path="external/rust/cros-libva" name="platform/external/rust/cros-libva" groups="pdk"/>
   <project path="external/rust/cxx" name="platform/external/rust/cxx" groups="pdk"/>
+  <project path="external/rust/ninja-to-soong" name="platform/external/rust/ninja-to-soong" groups="pdk"/>
   <project path="external/rust/pica" name="platform/external/rust/pica" groups="pdk"/>
+  <project path="external/rust/rutabaga_gfx" name="platform/external/rust/rutabaga_gfx" groups="pdk"/>
   <project path="external/ruy" name="platform/external/ruy" groups="pdk"/>
   <project path="external/s2-geometry-library-java" name="platform/external/s2-geometry-library-java" groups="pdk"/>
   <project path="external/sandboxed-api" name="platform/external/sandboxed-api" groups="pdk"/>
@@ -529,6 +533,7 @@
   <project path="external/skia" name="platform/external/skia" groups="pdk,qcom_msm8x26"/>
   <project path="external/sl4a" name="platform/external/sl4a" groups="pdk"/>
   <project path="external/slf4j" name="platform/external/slf4j" groups="pdk"/>
+  <project path="external/smack" name="platform/external/smack" groups="pdk"/>
   <project path="external/snakeyaml" name="platform/external/snakeyaml" groups="pdk"/>
   <project path="external/sonic" name="platform/external/sonic" groups="pdk"/>
   <project path="external/sonivox" name="platform/external/sonivox" groups="pdk"/>
@@ -596,6 +601,7 @@
   <project path="external/wuffs-mirror-release-c" name="platform/external/wuffs-mirror-release-c" groups="pdk,qcom_msm8x26"/>
   <project path="external/wycheproof" name="platform/external/wycheproof" groups="pdk"/>
   <project path="external/xmp_toolkit" name="platform/external/xmp_toolkit" groups="pdk"/>
+  <project path="external/XMP-Toolkit-SDK" name="platform/external/XMP-Toolkit-SDK" groups="pdk"/>
   <project path="external/XNNPACK" name="platform/external/XNNPACK" groups="pdk"/>
   <project path="external/xz-embedded" name="platform/external/xz-embedded" groups="pdk"/>
   <project path="external/xz-java" name="platform/external/xz-java" groups="pdk"/>
@@ -653,7 +659,6 @@
   <project path="hardware/libhardware" name="platform/hardware/libhardware" groups="pdk"/>
   <project path="hardware/libhardware_legacy" name="platform/hardware/libhardware_legacy" groups="pdk"/>
   <project path="hardware/nxp/keymint" name="platform/hardware/nxp/keymint" groups="pdk"/>
-  <project path="hardware/nxp/uwb" name="platform/hardware/nxp/uwb"/>
   <project path="hardware/nxp/weaver" name="platform/hardware/nxp/weaver" groups="pdk"/>
   <project path="hardware/qcom/wlan" name="platform/hardware/qcom/wlan" groups="qcom_wlan,pdk-qcom"/>
   <project path="hardware/ril" name="platform/hardware/ril" groups="pdk"/>
@@ -719,6 +724,7 @@
   <project path="packages/apps/CellBroadcastReceiver" name="platform_packages_apps_CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" remote="grapheneos" aosp-name="platform/packages/apps/CellBroadcastReceiver"/>
   <project path="packages/apps/CertInstaller" name="platform/packages/apps/CertInstaller" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/apps/Contacts" name="platform_packages_apps_Contacts" groups="pdk-fs" remote="grapheneos" aosp-name="platform/packages/apps/Contacts"/>
+  <project path="packages/apps/ContactsPicker" name="platform/packages/apps/ContactsPicker" groups="pdk-fs"/>
   <project path="packages/apps/DeskClock" name="platform_packages_apps_DeskClock" groups="pdk-fs" remote="grapheneos"/>
   <project path="packages/apps/DevCamera" name="platform/packages/apps/DevCamera" groups="pdk"/>
   <project path="packages/apps/DeviceDiagnostics" name="platform/packages/apps/DeviceDiagnostics" groups="pdk"/>
@@ -808,7 +814,7 @@
   <project path="packages/modules/ThreadNetwork" name="platform/packages/modules/ThreadNetwork" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/modules/UprobeStats" name="platform/packages/modules/UprobeStats" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/modules/Uwb" name="platform_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="grapheneos" aosp-name="platform/packages/modules/Uwb"/>
-  <project path="packages/modules/Virtualization" name="platform_packages_modules_Virtualization" groups="pdk" remote="grapheneos" aosp-name="platform/packages/modules/Virtualization"/>
+  <project path="packages/modules/Virtualization" name="platform_packages_modules_Virtualization" groups="pdk" remote="grapheneos-gitlab" aosp-name="platform/packages/modules/Virtualization"/>
   <project path="packages/modules/vndk" name="platform/packages/modules/vndk" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/modules/Wifi" name="platform_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="grapheneos" aosp-name="platform/packages/modules/Wifi"/>
   <project path="packages/providers/BlockedNumberProvider" name="platform/packages/providers/BlockedNumberProvider" groups="pdk-fs"/>
@@ -828,6 +834,7 @@
   <project path="packages/services/AlternativeNetworkAccess" name="platform/packages/services/AlternativeNetworkAccess" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/services/BuiltInPrintService" name="platform/packages/services/BuiltInPrintService" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/services/Car" name="platform/packages/services/Car" groups="pdk-cw-fs,pdk-fs"/>
+  <project path="packages/services/CrossDeviceSync" name="platform/packages/services/CrossDeviceSync" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/services/DeviceAsWebcam" name="platform/packages/services/DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/services/Iwlan" name="platform/packages/services/Iwlan" groups="pdk-cw-fs,pdk-fs"/>
   <project path="packages/services/Mms" name="platform_packages_services_Mms" groups="pdk-cw-fs,pdk-fs" remote="grapheneos" aosp-name="platform/packages/services/Mms"/>
@@ -858,6 +865,7 @@
   <project path="prebuilts/go/linux-x86" name="platform/prebuilts/go/linux-x86" groups="linux,pdk,tradefed" clone-depth="1"/>
   <project path="prebuilts/gradle-plugin" name="platform/prebuilts/gradle-plugin" groups="pdk,pdk-cw-fs,pdk-fs" clone-depth="1"/>
   <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" groups="pdk,sysui-studio" clone-depth="1"/>
+  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" groups="pdk,sysui-studio" clone-depth="1"/>
   <project path="prebuilts/jdk/jdk8" name="platform/prebuilts/jdk/jdk8" groups="pdk" clone-depth="1"/>
   <project path="prebuilts/ktlint" name="platform/prebuilts/ktlint" groups="pdk,sysui-studio" clone-depth="1"/>
   <project path="prebuilts/manifest-merger" name="platform/prebuilts/manifest-merger" groups="pdk" clone-depth="1"/>
@@ -895,7 +903,6 @@
   <project path="prebuilts/rust" name="platform/prebuilts/rust" groups="pdk" clone-depth="1"/>
   <project path="prebuilts/sdk" name="platform/prebuilts/sdk" groups="pdk,sysui-studio" clone-depth="1"/>
   <project path="prebuilts/tools" name="platform/prebuilts/tools" groups="pdk,tools,sysui-studio" clone-depth="1"/>
-  <project path="prebuilts/vndk/v30" name="platform/prebuilts/vndk/v30" groups="pdk" clone-depth="1"/>
   <project path="prebuilts/vndk/v31" name="platform/prebuilts/vndk/v31" groups="pdk" clone-depth="1"/>
   <project path="prebuilts/vndk/v32" name="platform/prebuilts/vndk/v32" groups="pdk" clone-depth="1"/>
   <project path="prebuilts/vndk/v33" name="platform/prebuilts/vndk/v33" groups="pdk" clone-depth="1"/>
@@ -929,6 +936,7 @@
   <project path="system/libprocinfo" name="platform/system/libprocinfo" groups="pdk"/>
   <project path="system/librustutils" name="platform/system/librustutils" groups="pdk"/>
   <project path="system/libsysprop" name="platform/system/libsysprop" groups="pdk"/>
+  <project path="system/libueventd-rs" name="platform/system/libueventd-rs" groups="pdk"/>
   <project path="system/libufdt" name="platform/system/libufdt" groups="pdk"/>
   <project path="system/liburingutils" name="platform/system/liburingutils" groups="pdk"/>
   <project path="system/libvintf" name="platform/system/libvintf" groups="pdk"/>
@@ -968,6 +976,7 @@
   <project path="test/catbox" name="platform/test/catbox" groups="pdk"/>
   <project path="test/cts-root" name="platform/test/cts-root"/>
   <project path="test/dittosuite" name="platform/test/dittosuite" groups="pdk"/>
+  <project path="test/graphics" name="platform/test/graphics" groups="pdk-desktop,vendor"/>
   <project path="test/mlts/benchmark" name="platform/test/mlts/benchmark" groups="pdk"/>
   <project path="test/mlts/models" name="platform/test/mlts/models" groups="pdk"/>
   <project path="test/mts" name="platform/test/mts"/>
@@ -996,12 +1005,14 @@
   <project path="tools/doc_generation" name="platform/tools/doc_generation" groups="tools,pdk"/>
   <project path="tools/external_updater" name="platform/tools/external_updater" groups="tools"/>
   <project path="tools/external/fat32lib" name="platform/tools/external/fat32lib" groups="tools"/>
+  <project path="tools/lint_checks" name="platform/tools/lint_checks" groups="pdk"/>
   <project path="tools/loganalysis" name="platform/tools/loganalysis" groups="nopresubmit,pdk,tradefed"/>
   <project path="tools/metalava" name="platform_tools_metalava" groups="pdk,tools" remote="grapheneos" aosp-name="platform/tools/metalava"/>
   <project path="tools/ndkports" name="platform/tools/ndkports" groups="pdk"/>
   <project path="tools/netsim" name="platform/tools/netsim" groups="pdk"/>
   <project path="tools/platform-compat" name="tools/platform-compat" groups="pdk-cw-fs,pdk-fs,pdk,sysui-studio"/>
   <project path="tools/repohooks" name="platform/tools/repohooks" groups="adt-infra,cts,developers,motodev,pdk,tools,tradefed,sysui-studio"/>
+  <project path="tools/rootcanal" name="platform/tools/rootcanal" groups="pdk"/>
   <project path="tools/security" name="platform/tools/security" groups="pdk,tools"/>
   <project path="tools/test/connectivity" name="platform/tools/test/connectivity" groups="pdk"/>
   <project path="tools/test/mobly_extensions" name="platform/tools/test/mobly_extensions" groups="pdk"/>
